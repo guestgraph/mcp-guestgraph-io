@@ -12,7 +12,7 @@
     "test": "node --test 'test/*.test.mjs'"
   },
   "dependencies": {
-    "@companygraph/chat-server": "0.48.0"
+    "@companygraph/chat-server": "0.48.1"
   },
   "devDependencies": {
     "@robertblust/design": "github:robertblust/design#v0.166.0",
